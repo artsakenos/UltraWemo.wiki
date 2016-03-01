@@ -14,8 +14,8 @@ This is the only project that allow you to control your WeMo Devices with a pure
 # Supported Devices
 * WeMo Switch
 
-# Status and Todo List
-* WeMo Insight Switch
+# Development Status
+* 2016-04-01 API will discover devices and control a Wemo Switch.
+* 2016-05-01 API will control a WeMo Insight Switch
 
-The list of supported devices will be added as soon as I buy and test them. Pull requests are welcome.
-For any suggestion contact me.
+Pull requests are welcome, for any suggestion contact me at _artsakenos+ultrawemo on gmail_.
